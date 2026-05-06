@@ -1,0 +1,14 @@
+{
+    "git.ignoreLimitWarning": true,
+    "workbench.editor.autoLockGroups": {
+        "agentSessionsWelcomePage": true,
+        "default": true,
+        "workbench.editor.chatSession": true,
+        "workbench.editor.chatDebug": true,
+        "workbench.editorinputs.searchEditorInput": true,
+        "workbench.editor.browser": true,
+        "notebookOutputEditor": true,
+        "jupyter-notebook": true,
+        "ijnb-notebook": true
+    }
+}
